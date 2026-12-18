@@ -249,6 +249,7 @@
         0.0,
         0.2,
         0.3,
+        0.4,
         0.5,
         1.0
       ],
@@ -815,7 +816,7 @@
         "uuid": "57298579-e233-4a17-a12d-aca6226052c8"
       }
     ],
-    "used_designators": "",
+    "used_designators": "D4-7,L1,#PWR103,#PWR110-119,C8-12,R15-16,TP5-6,U3-5",
     "variants": []
   },
   "sheets": [
