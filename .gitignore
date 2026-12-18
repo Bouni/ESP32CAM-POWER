@@ -32,3 +32,6 @@ fp-info-cache
 
 # gerber files
 gerber
+
+.history
+*.lck
